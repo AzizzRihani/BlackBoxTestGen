@@ -1,0 +1,132 @@
+[
+  {
+    "tag": "input",
+    "selector": "#username-input",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:49.515Z",
+    "id": "username-input",
+    "type": "text",
+    "placeholder": "Username"
+  },
+  {
+    "tag": "input",
+    "selector": "#password-input",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:49.515Z",
+    "id": "password-input",
+    "type": "password",
+    "placeholder": "Password"
+  },
+  {
+    "tag": "button",
+    "selector": "#login-button",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:49.515Z",
+    "id": "login-button",
+    "type": "submit",
+    "text": "Login"
+  },
+  {
+    "tag": "button",
+    "selector": "#register-button",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:49.515Z",
+    "id": "register-button",
+    "type": "submit",
+    "text": "Register"
+  },
+  {
+    "tag": "button",
+    "selector": "#logout-button",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:44.474Z",
+    "id": "logout-button",
+    "type": "submit",
+    "text": "Logout"
+  },
+  {
+    "tag": "input",
+    "selector": "#task-title-input",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:44.474Z",
+    "id": "task-title-input",
+    "type": "text",
+    "placeholder": "Title"
+  },
+  {
+    "tag": "textarea",
+    "selector": "#task-description-input",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:44.474Z",
+    "id": "task-description-input",
+    "type": "textarea",
+    "placeholder": "Description"
+  },
+  {
+    "tag": "select",
+    "selector": "#task-priority-select",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:44.474Z",
+    "id": "task-priority-select",
+    "type": "select-one",
+    "value": "high",
+    "text": "Low\nMedium\nHigh"
+  },
+  {
+    "tag": "select",
+    "selector": "#task-category-select",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:44.474Z",
+    "id": "task-category-select",
+    "type": "select-one",
+    "text": "Select Category\nWork\nHacked"
+  },
+  {
+    "tag": "input",
+    "selector": "#task-due-date-input",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:44.474Z",
+    "id": "task-due-date-input",
+    "type": "date"
+  },
+  {
+    "tag": "button",
+    "selector": "#add-task-button",
+    "disabled": true,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:44.474Z",
+    "id": "add-task-button",
+    "type": "submit",
+    "text": "Add Task"
+  },
+  {
+    "tag": "button",
+    "selector": "#delete-task-689677427b4829580fb2a593-button",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:41.448Z",
+    "id": "delete-task-689677427b4829580fb2a593-button",
+    "type": "submit",
+    "text": "Delete"
+  },
+  {
+    "tag": "input",
+    "selector": "#task-completion-689677427b4829580fb2a593-checkbox",
+    "disabled": false,
+    "visible": true,
+    "timestamp": "2025-08-08T22:16:41.448Z",
+    "id": "task-completion-689677427b4829580fb2a593-checkbox",
+    "type": "checkbox",
+    "value": "on"
+  }
+]
